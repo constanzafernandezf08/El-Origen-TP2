@@ -5,4 +5,11 @@
         align-items: center;
         gap: 15px;
     }
+    .logo{
+        text-align: center;
+    }
+    .logo img{
+        width: 180px;
+        height: auto;
+    }
 }
