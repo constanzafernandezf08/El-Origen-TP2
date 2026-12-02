@@ -26,6 +26,9 @@
         margin: 0;
     }
     h2{
+        font-size: x-large;
+    }
+    h3{
         font-size: large;
     }
 }
