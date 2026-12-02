@@ -10,6 +10,10 @@
     }
     .logo img{
         width: 180px;
+        max-width: 50%;
         height: auto;
+    }
+    main{
+        padding: 20px 10px;
     }
 }
