@@ -51,6 +51,6 @@
     }
     #ficha{
         font-size: smaller;
-        align-items: flex-end;
+        margin-top: 0%;
     }
 }
