@@ -65,4 +65,9 @@
     .cajas{
         font-size: small;
     }
+    .maindecontacto{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
 }
