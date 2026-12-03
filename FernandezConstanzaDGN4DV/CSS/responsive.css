@@ -55,6 +55,9 @@
     }
     .contacto{
         margin-bottom: 30px;
+        width: 100%;
+        margin-left: 10px;
+        margin-right: 10px;
     }
     form{
         font-size: small;
