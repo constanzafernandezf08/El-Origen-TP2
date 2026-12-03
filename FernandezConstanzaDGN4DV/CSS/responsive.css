@@ -56,4 +56,10 @@
     .contacto{
         margin-bottom: 30px;
     }
+    form{
+        font-size: small;
+    }
+    .cajas{
+        font-size: small;
+    }
 }
