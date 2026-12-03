@@ -48,9 +48,9 @@
     .ficha img{
         width: 35%;
         height: auto;
-        align-items: flex-end;
     }
     #ficha{
         font-size: smaller;
+        align-items: flex-end;
     }
 }
