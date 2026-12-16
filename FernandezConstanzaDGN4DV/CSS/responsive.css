@@ -26,13 +26,15 @@
    } */
     nav.responsive{
         display: flex;
-        flex-direction: row;
+        /* flex-direction: row; */
         align-items: center;
-        width: 100%;
+        width: auto;
+        margin: 0;
     }
     nav.responsive img{
         width: 220px;
         height: auto;
+        display: block;
     }
     .hamburguesa{
         display: block;
@@ -104,6 +106,7 @@
     font-size: 30px;
     cursor: pointer;
     margin-left: auto;
+    
 }
     
 }
