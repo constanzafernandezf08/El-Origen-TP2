@@ -4,7 +4,7 @@
         flex-direction: column;
         align-items: center;
     }
-    nav.centro{
+    /* nav.centro{
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -20,7 +20,33 @@
    nav.responsive img{
     width: 220px;
     height: auto;
-   }
+   } */
+    nav.responsive{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+    }
+    nav.responsive img{
+        width: 220px;
+        height: auto;
+    }
+    .hamburguesa{
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+    }
+    nav.centro{
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+    #menu:checked ~ nav.centro{
+        display: flex;
+    }
     main{
         padding: 0 20px;
         margin: 0;
