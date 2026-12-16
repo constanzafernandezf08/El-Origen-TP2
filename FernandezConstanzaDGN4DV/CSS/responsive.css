@@ -93,14 +93,13 @@
         font-size: small;
         box-sizing: border-box;
     }
+    .hamburguesa{
+    display: none;
+    color: black;
+}
     
 }
 
 #menu{
     display: none;
-}
-
-.hamburguesa{
-    display: none;
-    color: black;
 }
